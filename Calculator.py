@@ -1,4 +1,5 @@
 print("===== SIMPLE CALCULATOR =====")
+print("\nWelcome to My Calculator Project!\n")
 
 num1 = float(input("Enter first number: ")) 
 num2 = float(input("Enter second number: "))
